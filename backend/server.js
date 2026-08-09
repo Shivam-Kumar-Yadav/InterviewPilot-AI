@@ -1,4 +1,5 @@
 require("dotenv").config();
+const path = require("path");
 const express = require("express");
 const cors = require("cors");
 const interviewRoute = require("./routes/interview");
@@ -7,5 +8,6 @@ app.use(cors());
 app.use(express.json({ limit: "100kb" }));
 app.use("/api/interview", interviewRoute);
 app.get("/health", (req, res) => res.json({ status: "ok", service: "InterviewPilot AI" }));
+app.use(express.static(path.join(__dirname, "../frontend")));
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+app.listen(PORT, () => console.log("Server running on http://localhost:" + PORT));
