@@ -1,0 +1,81 @@
+{
+  "Environment & Tooling": {
+    "easy": [
+      "What is VS Code?",
+      "Why do we use Python?",
+      "What is an IDE?",
+      "What is a virtual environment?",
+      "What is pip used for?"
+    ],
+    "medium": [
+      "Explain how virtual environments work.",
+      "Difference between pip and venv.",
+      "How do you debug code in VS Code?",
+      "What is Pylance?",
+      "Why should dependencies be isolated?"
+    ],
+    "hard": [
+      "Explain Python execution flow.",
+      "How does the Python interpreter execute code?",
+      "How does package management work internally?"
+    ]
+  },
+
+  "Data Foundations": {
+    "easy": [
+      "What is structured data?",
+      "Difference between CSV and JSON?",
+      "What is a database?",
+      "What is SQL?",
+      "Why do we clean data?"
+    ],
+    "medium": [
+      "Explain data preprocessing.",
+      "Difference between SQL and NoSQL.",
+      "What is normalization?",
+      "What is indexing?",
+      "Explain ETL."
+    ],
+    "hard": [
+      "Explain database indexing internally.",
+      "What is query optimization?",
+      "How does transaction management work?"
+    ]
+  },
+
+  "Embeddings & Vector Search": {
+    "easy": [
+      "What is an embedding?",
+      "Why do we use vector databases?",
+      "What is similarity search?"
+    ],
+    "medium": [
+      "Explain cosine similarity.",
+      "How does semantic search work?",
+      "Difference between keyword search and vector search?"
+    ],
+    "hard": [
+      "Explain ANN search.",
+      "How does FAISS work?",
+      "Why are embeddings useful for LLMs?"
+    ]
+  },
+
+  "LLM Core": {
+    "easy": [
+      "What is an LLM?",
+      "What is prompt engineering?",
+      "What is a token?"
+    ],
+    "medium": [
+      "Explain temperature in LLMs.",
+      "Difference between fine-tuning and prompting.",
+      "What is hallucination?"
+    ],
+    "hard": [
+      "Explain transformer architecture.",
+      "How does self-attention work?",
+      "What is RLHF?"
+    ]
+  }
+}

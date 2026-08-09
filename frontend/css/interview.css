@@ -1,0 +1,340 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+
+    background:#0f172a;
+    color:white;
+    overflow:hidden;
+
+}
+
+.background{
+
+    position:fixed;
+    width:100%;
+    height:100%;
+
+    background:
+    radial-gradient(circle at top left,#7c3aed55,transparent 40%),
+    radial-gradient(circle at bottom right,#2563eb55,transparent 40%);
+
+    filter:blur(60px);
+
+    z-index:-1;
+
+}
+
+.container{
+
+    display:grid;
+
+    grid-template-columns:280px 1fr;
+
+    height:100vh;
+
+}
+
+.sidebar{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border-right:1px solid rgba(255,255,255,.1);
+
+    padding:30px;
+
+}
+
+.sidebar h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.candidateCard{
+
+    background:rgba(255,255,255,.05);
+
+    padding:20px;
+
+    border-radius:15px;
+
+}
+
+.candidateCard h3{
+
+    margin-top:15px;
+
+}
+
+.progressBar{
+
+    width:100%;
+
+    height:10px;
+
+    background:#1f2937;
+
+    border-radius:20px;
+
+    margin-top:15px;
+
+}
+
+#progressFill{
+
+    width:12%;
+
+    height:100%;
+
+    background:#8b5cf6;
+
+    border-radius:20px;
+
+}
+
+.mainContent{
+    display:flex;
+    flex-direction:column;
+    height:100vh;
+    padding:30px;
+    overflow:hidden;
+}
+
+.chatBox{
+    flex:1;
+    min-height:0;
+    overflow-y:auto;
+    overflow-x:hidden;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+.chatBox::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.chatBox::-webkit-scrollbar-thumb{
+
+    background:#7c3aed;
+
+    border-radius:20px;
+
+}
+
+.chatBox::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+.aiMessage{
+
+    width:70%;
+
+    background:#4338ca;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    margin-bottom:15px;
+
+}
+
+.userMessage{
+
+    width:70%;
+
+    margin-left:auto;
+
+    background:#2563eb;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    margin-bottom:15px;
+
+}
+
+.inputArea{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+    flex-shrink: 0;
+}
+
+.inputArea input{
+
+    flex:1;
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+}
+
+.inputArea button{
+
+    width:180px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#7c3aed;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+}
+
+.inputArea button:hover{
+
+    background:#8b5cf6;
+
+}
+
+#feedbackBox{
+    display:none;
+    flex-shrink:0;
+    margin-top:20px;
+    background:#1f2937;
+    padding:20px;
+    border-radius:15px;
+}
+.feedbackCard{
+
+    display:none;
+
+    margin-top:20px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    border:1px solid rgba(255,255,255,.1);
+
+    animation:fadeIn .5s ease;
+
+}
+
+.scoreCard{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    margin:20px 0;
+
+}
+
+.scoreBox{
+
+    flex:1;
+
+    background:#1f2937;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+}
+
+.scoreBox h2{
+
+    color:#8b5cf6;
+
+    font-size:32px;
+
+}
+
+.progress{
+
+    width:100%;
+
+    height:12px;
+
+    background:#374151;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-top:8px;
+
+}
+
+.progress div{
+
+    height:100%;
+
+    background:linear-gradient(90deg,#7c3aed,#2563eb);
+
+}
+
+.feedbackList{
+
+    margin-top:20px;
+
+}
+
+.feedbackList li{
+
+    margin:8px 0;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InterviewPilot AI</title>
+
+    <link rel="stylesheet" href="./css/interview.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <h2>🤖 InterviewPilot AI</h2>
+
+        <div class="candidateCard">
+
+            <h3>Candidate</h3>
+
+            <p id="candidateName">Loading...</p>
+
+            <h3>Progress</h3>
+
+            <div class="progressBar">
+
+                <div id="progressFill"></div>
+
+            </div>
+
+            <p id="progressText">Question 1 / 8</p>
+
+        </div>
+
+    </div>
+
+    <div class="mainContent">
+
+        <div class="chatBox" id="chatBox">
+
+            <div class="aiMessage">
+                Welcome to InterviewPilot AI 🚀
+            </div>
+
+        </div>
+
+        <div id="feedbackBox" class="feedbackCard"></div>
+        <div class="inputArea">
+
+            <input
+                type="text"
+                id="answer"
+                placeholder="Type your answer..."
+            >
+
+            <button id="sendBtn">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="./js/interview.js"></script>
+
+</body>
+
+</html>
