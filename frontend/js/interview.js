@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/api/interview";
+const API_URL = "/api/interview";
 const chatBox = document.getElementById("chatBox"), form = document.getElementById("answerForm"), input = document.getElementById("answer"), send = document.getElementById("sendBtn"), feedbackBox = document.getElementById("feedbackBox");
 const sessionId = localStorage.getItem("sessionId"), candidateId = localStorage.getItem("candidateId");
 let done = false, questionNumber = 1, lastFeedback;
